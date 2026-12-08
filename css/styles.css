@@ -1,11 +1,25 @@
 /* dark mode */
 
+:root {
+    --bg: #f0f0f0;
+    --text: rgb(0, 0, 0);
+    --footer-bg: #333;
+    --footer-text: #fff;
+}
+
+:root[data-theme="dark"] {
+    --bg: #333;
+    --text: #fff;
+    --footer-bg: #f0f0f0;
+    --footer-text: rgb(0, 0, 0);
+}
+
 .footer {
     position: fixed;
     bottom: 0;
     width: 100%;
-    background-color: #333;
-    color: #fff;
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
     text-align: center;
 
 }
@@ -18,8 +32,8 @@
 }
 
 body {
-    background-color: #f0f0f0;
-    color: rgb(0, 0, 0);
+    background-color: var(--bg);
+    color: var(--text);
 }
 
 nav ul {
@@ -29,9 +43,11 @@ nav ul {
     gap: 20px;
     margin-top: 10px;
     margin-left: 43%;
+    font-weight: bold;
+    font-size: 18px;
 }
 
 nav a {
-    color: rgb(0, 0, 0);
+    color: var(--text);
     text-decoration: none;
 }
