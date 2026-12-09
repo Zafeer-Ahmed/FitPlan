@@ -24,12 +24,19 @@
 
         <main>
             <p>Welcome to FitPlan! WIP</p>
-            <div style="text-align: center;">
+            <div class="anatomy-page">
                 <h1>Pick a muscle</h1>
                 <p>Click a muscle to see exercises for it.</p>
 
-                <div class="anatomy">
-                    <object type="image/svg+xml" data="assets/anatomy.svg" style="width: 60%; max-width: 600px; height: auto; display: block; margin: 0 auto;"></object>
+                <div id="anatomy-layout" class="anatomy-layout">
+                    <div class="anatomy">
+                        <object id="anatomy-svg" type="image/svg+xml" data="assets/anatomy.svg" aria-label="Interactive muscle diagram"></object>
+                    </div>
+                    <section id="muscle-exercises" aria-live="polite" hidden>
+                        <h2 id="muscle-title"></h2>
+                        <p id="muscle-status"></p>
+                        <div id="muscle-results" class="results"></div>
+                    </section>
                 </div>
             </div>
         </main>
@@ -40,5 +47,6 @@
         </footer>
 
         <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/muscleSelection.js"></script>
     </body>
 </html>

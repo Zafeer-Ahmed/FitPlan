@@ -22,8 +22,45 @@
             <button id="theme-toggle" type="button">Dark mode</button>
         </header>
 
-        <main>
-            <p>Workouts WIP</p>
+        <main style="text-align:center;"
+            <h1>Search exercises</h1>
+
+            <form id="filters">
+                <label for="q">Name</label>
+                <input id="q" type="search" placeholder="e.g. squat">
+
+                <label for="muscle">Muscle</label>
+                <select id="muscle">
+                    <option value="">All</option>
+                    <option value="chest">Chest</option>
+                    <option value="shoulders">Shoulders</option>
+                    <option value="biceps">Biceps</option>
+                    <option value="triceps">Triceps</option>
+                    <option value="forearms">Forearms</option>
+                    <option value="core">Core</option>
+                    <option value="traps">Traps</option>
+                    <option value="lats">Lats</option>
+                    <option value="lower-back">Lower back</option>
+                    <option value="glutes">Glutes</option>
+                    <option value="quads">Quads</option>
+                    <option value="hamstrings">Hamstrings</option>
+                    <option value="calves">Calves</option>
+                </select>
+
+                <label for="equipment">Equipment</label>
+                <select id="equipment"><option value="">All</option></select>
+
+                <label for="level">Difficulty</label>
+                <select id="level">
+                    <option value="">All</option>
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                </select>
+            </form>
+
+            <p id="status" role="status"></p>
+            <div id="results" class="results"></div>
         </main>
 
         <footer class="footer">
@@ -31,5 +68,6 @@
         </footer>
 
         <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/search.js"></script>
     </body>
 </html>

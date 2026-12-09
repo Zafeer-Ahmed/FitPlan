@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FitPlan | Exercise details</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="workouts.html">Workouts</a></li>
+                    <li><a href="saved.html">Saved</a></li>
+                    <li><a href="planner.html">Planner</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" type="button">Dark mode</button>
+        </header>
+
+        <main>
+            <p id="status" role="status">Loading exercise...</p>
+            <article id="exercise" class="exercise-detail" hidden></article>
+        </main>
+
+        <footer class="footer">
+            <p>Made by Zafeer as a course project.</p>
+        </footer>
+
+        <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/exercise.js"></script>
+    </body>
+</html>
