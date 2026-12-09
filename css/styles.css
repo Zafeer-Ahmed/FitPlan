@@ -5,6 +5,8 @@
     --text: rgb(0, 0, 0);
     --footer-bg: #333;
     --footer-text: #fff;
+    --surface: #f4f4f7;
+    --muscle: #dcdce6;
 }
 
 :root[data-theme="dark"] {
@@ -12,6 +14,8 @@
     --text: #fff;
     --footer-bg: #f0f0f0;
     --footer-text: rgb(0, 0, 0);
+    --surface: #181b22;
+    --muscle: #3a4150;
 }
 
 .footer {
